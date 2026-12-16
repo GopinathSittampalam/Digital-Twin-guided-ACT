@@ -73,10 +73,6 @@ Main findings:
 - **Splitting the task helps only together with relative Cartesian actions.** With joint angles, splitting the task made success worse, because the same small gripper correction needs different joint movements at different places on the table.
 - Our pick success did **not depend on where the cylinder was** on the table. The full-task relative Cartesian policy's success did depend on position.
 
-See the paper for the statistical tests (Wilson intervals, Fisher's exact test, logistic regression) and the full failure analysis.
-
-
-
 ---
 ### Why each approach fails
  
