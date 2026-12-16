@@ -75,6 +75,23 @@ Main findings:
 
 See the paper for the statistical tests (Wilson intervals, Fisher's exact test, logistic regression) and the full failure analysis.
 
+
+
+---
+### Why each approach fails
+ 
+The DT logs every step of every trial: the gripper position, the joint angles and the command sent to the arm. From these logs, each failed pick or place was given one cause:
+ 
+<p align="center">
+  <img src="assets/figures/fig_failure_causes.png" width="70%" alt="Causes of the failed pick and place stages for each approach and number of demonstrations.">
+</p>
+ 
+- **Our approach** mostly failed by **near misses**: 62 of its 65 failed picks closed the gripper within 5 cm of the cylinder's centre.
+- **The joint-angle subtask policies** mostly **lost the target**: the arm swung away from the object, often because of a wrong prediction for the base joint.
+- **The full-task joint-angle policy** most often closed the gripper far from the cylinder, or never reached it.
+- **The full-task relative Cartesian policy** often drifted away, and it was the only approach that asked the arm to reach targets outside its reach.
+ 
+See the paper for the statistical tests (Wilson intervals, Fisher's exact test, logistic regression) and the full failure analysis.
 ---
 
 ## Videos
