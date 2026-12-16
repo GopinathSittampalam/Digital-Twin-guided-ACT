@@ -30,13 +30,13 @@ We split the work between a **digital twin (DT)** and short learned policies:
 
 
 <p align="center">
-  <img src="assets/figures/system_overview.png" width="70%" alt="System overview: the DT positions the arm, records demonstrations and runs the trained ACT policies.">
+  <img src="assets/figures/system_overview.png" width="50%" alt="System overview: the DT positions the arm, records demonstrations and runs the trained ACT policies.">
 </p>
 
 The task is split into four stages. The DT runs the approach and transfer stages and hands over to the ACT policies for picking and placing:
 
 <p align="center">
-  <img src="assets/figures/four_stages.png" width="60%" alt="The four stages: approach (DT), pick (ACT), transfer (DT) and place (ACT).">
+  <img src="assets/figures/four_stages.png" width="50%" alt="The four stages: approach (DT), pick (ACT), transfer (DT) and place (ACT).">
 </p>
 
 | Stage | Carried out by |
