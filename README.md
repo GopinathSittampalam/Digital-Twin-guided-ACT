@@ -107,13 +107,66 @@ The DT logs every step of every trial: the gripper position, the joint angles an
 ---
 
 ## Additional results
-
-<!-- Add the figures and tables that did not fit in the paper -->
-
-- Workspace maps (where each trial succeeded or failed) for **every approach and number of demonstrations**, not only the 100-demonstration maps shown in the paper.
-- Pick and place success for each approach, with 95% Wilson intervals.
-- Failure causes for each approach and stage, from the DT's step logs.
-- Carry-path comparison: the DT's straight transfer in the demonstrations against the paths learned by the full-task policies.
+ 
+### Workspace maps for every approach and number of demonstrations
+ 
+The paper shows the workspace maps only for our approach with 100 demonstrations. Here are the maps for **all four approaches with 25, 50, 75 and 100 demonstrations**, seen from above with the robot base at the bottom (the black square) and the robot's left on the left:
+ 
+- **Top row (pick):** where the cylinder was in each trial.
+- **Bottom row (place):** where the box was in each trial.
+- **Green circles** are successes, **red crosses** failures, and **blue dots** the positions where demonstrations were recorded. All four approaches were trained on the same demonstrations, so the blue dots are the same in every map.
+- Each of the 87 test positions is shown once, keeping the most successful attempt there, so the counts match the paper.
+- For the two full-task approaches, the place row shows only the trials in which the cylinder was picked.
+ 
+#### DT + relative Cartesian subtask ACT (ours)
+ 
+<p align="center">
+  <img src="assets/figures/workspace_map/workspace_maps_ours.png" width="70%" alt="Workspace maps for our approach with 25, 50, 75 and 100 demonstrations">
+</p>
+ 
+Successes are spread across the whole workspace, including positions between the demonstrations, at every number of demonstrations.
+ 
+#### DT + joint-angle subtask ACT
+ 
+<p align="center">
+  <img src="assets/figures/workspace_map/workspace_maps_dt_joint_subtasks.png" width="70%" alt="Workspace maps for the joint-angle subtask approach with 25, 50, 75 and 100 demonstrations">
+</p>
+ 
+With the same DT and the same demonstrations, but joint-angle actions, the pick and place policies fail almost everywhere.
+ 
+#### Full-task joint-angle ACT (standard ACT)
+ 
+<p align="center">
+  <img src="assets/figures/workspace_map/workspace_maps_full_task_joint.png" width="70%" alt="Workspace maps for the full-task joint-angle policy with 25, 50, 75 and 100 demonstrations">
+</p>
+ 
+#### Full-task relative Cartesian ACT
+ 
+<p align="center">
+  <img src="assets/figures/workspace_map/workspace_maps_full_task_relative_cartesian.png" width="70%" alt="Workspace maps for the full-task relative Cartesian policy with 25, 50, 75 and 100 demonstrations">
+</p>
+ 
+The full-task relative Cartesian policy picks more often on the robot's right than on its left.
+ 
+### Carry paths: demonstrations against full-task policies
+ 
+In the full-task demonstrations, the DT carried the cylinder from the grasp spot to the box. Its carry was almost a straight line. The full-task policies had to learn this carry from those demonstrations, and they did not copy it well:
+ 
+<p align="center">
+  <img src="assets/figures/carry_path_comparison-v1.png" width="70%" alt="Carry paths of the demonstrations and of the two full-task policies, and how much longer than a straight line each was">
+</p>
+ 
+- **Left three panels:** each line is one carry, stretched so that it runs from its start (0) to its end (1), with its sideways distance from the straight line between them. A perfectly straight carry is the dashed line.
+- **Right panel:** how much longer each carry was than the straight line (1.00 = perfectly straight).
+ 
+| | Carries measured | Median path ÷ straight line | Median sideways stray |
+|---|---|---|---|
+| Demonstrations (DT) | 90 | 1.00 | 0.6 cm |
+| Full-task relative Cartesian ACT | 33 | 1.19 | 5.5 cm |
+| Full-task joint-angle ACT | 28 | 1.25 | 3.9 cm |
+ 
+Only the transfer itself is measured: from 3 cm after leaving the grasp spot to 3 cm before the release spot, so the small adjustments of picking and placing are left out. Policy carries are from successful full-task trials, with all demonstration counts together. Carries are counted only where the grasp and release could be found in the log: 90 of the 100 demonstrations, and 33 of 56 and 28 of 38 successful trials of the two full-task policies. In our approach this carry is done by the DT and is never learned.
+ 
 
 ---
 
