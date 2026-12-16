@@ -121,7 +121,7 @@ The paper shows the workspace maps only for our approach with 100 demonstrations
 #### DT + relative Cartesian subtask ACT (ours)
  
 <p align="center">
-  <img src="assets/figures/workspace_map/workspace_maps_ours.png" width="70%" alt="Workspace maps for our approach with 25, 50, 75 and 100 demonstrations">
+  <img src="assets/figures/workspace_map/workspace_maps_ours.png" width="100%" alt="Workspace maps for our approach with 25, 50, 75 and 100 demonstrations">
 </p>
  
 Successes are spread across the whole workspace, including positions between the demonstrations, at every number of demonstrations.
@@ -129,7 +129,7 @@ Successes are spread across the whole workspace, including positions between the
 #### DT + joint-angle subtask ACT
  
 <p align="center">
-  <img src="assets/figures/workspace_map/workspace_maps_dt_joint_subtasks.png" width="70%" alt="Workspace maps for the joint-angle subtask approach with 25, 50, 75 and 100 demonstrations">
+  <img src="assets/figures/workspace_map/workspace_maps_dt_joint_subtasks.png" width="100%" alt="Workspace maps for the joint-angle subtask approach with 25, 50, 75 and 100 demonstrations">
 </p>
  
 With the same DT and the same demonstrations, but joint-angle actions, the pick and place policies fail almost everywhere.
@@ -137,13 +137,13 @@ With the same DT and the same demonstrations, but joint-angle actions, the pick 
 #### Full-task joint-angle ACT (standard ACT)
  
 <p align="center">
-  <img src="assets/figures/workspace_map/workspace_maps_full_task_joint.png" width="70%" alt="Workspace maps for the full-task joint-angle policy with 25, 50, 75 and 100 demonstrations">
+  <img src="assets/figures/workspace_map/workspace_maps_full_task_joint.png" width="100%" alt="Workspace maps for the full-task joint-angle policy with 25, 50, 75 and 100 demonstrations">
 </p>
  
 #### Full-task relative Cartesian ACT
  
 <p align="center">
-  <img src="assets/figures/workspace_map/workspace_maps_full_task_relative_cartesian.png" width="70%" alt="Workspace maps for the full-task relative Cartesian policy with 25, 50, 75 and 100 demonstrations">
+  <img src="assets/figures/workspace_map/workspace_maps_full_task_relative_cartesian.png" width="100%" alt="Workspace maps for the full-task relative Cartesian policy with 25, 50, 75 and 100 demonstrations">
 </p>
  
 The full-task relative Cartesian policy picks more often on the robot's right than on its left.
@@ -153,7 +153,7 @@ The full-task relative Cartesian policy picks more often on the robot's right th
 In the full-task demonstrations, the DT carried the cylinder from the grasp spot to the box. Its carry was almost a straight line. The full-task policies had to learn this carry from those demonstrations, and they did not copy it well:
  
 <p align="center">
-  <img src="assets/figures/carry_path_comparison-v1.png" width="70%" alt="Carry paths of the demonstrations and of the two full-task policies, and how much longer than a straight line each was">
+  <img src="assets/figures/carry_path_comparison-v1.png" width="100%" alt="Carry paths of the demonstrations and of the two full-task policies, and how much longer than a straight line each was">
 </p>
  
 - **Left three panels:** each line is one carry, stretched so that it runs from its start (0) to its end (1), with its sideways distance from the straight line between them. A perfectly straight carry is the dashed line.
