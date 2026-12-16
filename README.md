@@ -90,21 +90,7 @@ The DT logs every step of every trial: the gripper position, the joint angles an
 - **The joint-angle subtask policies** mostly **lost the target**: the arm swung away from the object, often because of a wrong prediction for the base joint.
 - **The full-task joint-angle policy** most often closed the gripper far from the cylinder, or never reached it.
 - **The full-task relative Cartesian policy** often drifted away, and it was the only approach that asked the arm to reach targets outside its reach.
----
 
-## Videos
-
-<!-- Add one entry per video. GitHub plays .mp4 files linked from the repository, or use YouTube links. -->
-
-| Video | Description |
-|---|---|
-| [Full trial: our approach](#) | DT approach → pick policy → DT transfer → place policy |
-| [Demonstration recording](#) | Teleoperation through the DT, with the random hover offset before each learned stage |
-| [Comparison of the four approaches](#) | The same cylinder position for each approach |
-| [Typical failures](#) | Missed grasp (ours), drifting (full-task relative Cartesian), sudden base-joint swing (joint-angle subtasks) |
-| [DT screen recording](#) | Live DT view in the browser: tracked objects, planned path and hand-over |
-
----
 
 ## Additional results
  
@@ -167,6 +153,19 @@ In the full-task demonstrations, the DT carried the cylinder from the grasp spot
  
 Only the transfer itself is measured: from 3 cm after leaving the grasp spot to 3 cm before the release spot, so the small adjustments of picking and placing are left out. Policy carries are from successful full-task trials, with all demonstration counts together. Carries are counted only where the grasp and release could be found in the log: 90 of the 100 demonstrations, and 33 of 56 and 28 of 38 successful trials of the two full-task policies. In our approach this carry is done by the DT and is never learned.
  
+---
+
+## Videos
+
+<!-- Add one entry per video. GitHub plays .mp4 files linked from the repository, or use YouTube links. -->
+
+| Video | Description |
+|---|---|
+| [Full trial: our approach](#) | DT approach → pick policy → DT transfer → place policy |
+| [Demonstration recording](#) | Teleoperation through the DT, with the random hover offset before each learned stage |
+| [Comparison of the four approaches](#) | The same cylinder position for each approach |
+| [Typical failures](#) | Missed grasp (ours), drifting (full-task relative Cartesian), sudden base-joint swing (joint-angle subtasks) |
+| [DT screen recording](#) | Live DT view in the browser: tracked objects, planned path and hand-over |
 
 ---
 
@@ -214,8 +213,4 @@ If you find this work useful, please cite:
 
 ## Contact
 
-Gopinath Sittampalam, School of Information Technology, Deakin University. Email: s226069792@deakin.edu.au
-
-## Acknowledgements
-
-<!-- Funding, lab and colleagues -->
+<!-- Gopinath Sittampalam, School of Information Technology, Deakin University. Email: s226069792@deakin.edu.au -->
