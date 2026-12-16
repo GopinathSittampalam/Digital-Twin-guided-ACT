@@ -61,6 +61,12 @@ We compare four approaches, one for each combination of **task form** (one polic
 | Full-task relative Cartesian ACT | 7 (8%) | 6 (7%) | 13 (15%) | 30 (34%) |
 | Full-task joint-angle ACT (standard ACT) | 1 (1%) | 3 (3%) | 18 (21%) | 16 (18%) |
 
+**Success rate against the number of demonstrations** for the pick stage, the place stage and the whole task. Error bars are 95% Wilson intervals:
+ 
+<p align="center">
+  <img src="assets/figures/fig_demo_comparison.png" width="70%" alt="Success rate of the pick stage, place stage and whole task for each approach with 25, 50, 75 and 100 demonstrations.">
+</p>
+
 Main findings:
 
 - With only **25 demonstrations**, our approach completed the task more often than either full-task policy did with 100.
