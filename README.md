@@ -30,7 +30,7 @@ We split the work between a **digital twin (DT)** and short learned policies:
 
 <!-- Replace with the system-overview figure from the paper -->
 <p align="center">
-  <img src="assets/figures/System_overview.pdf" width="70%" alt="System overview: the DT positions the arm, records demonstrations and runs the trained ACT policies.">
+  <img src="assets/figures/System_overview.png" width="70%" alt="System overview: the DT positions the arm, records demonstrations and runs the trained ACT policies.">
 </p>
 
 | Stage | Carried out by |
