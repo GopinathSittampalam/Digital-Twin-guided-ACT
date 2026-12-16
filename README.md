@@ -1,13 +1,13 @@
 # Data-Efficient Imitation Learning of Pick-and-Place: Digital Twin-Guided ACT
 
-**Gopinath Sittampalam<sup>1</sup>, Daniel T. H. Lai<sup>1</sup>, K. Shanti Swarup<sup>2</sup>, Roopak Sinha<sup>1</sup>**
+<!-- **Gopinath Sittampalam<sup>1</sup>, Daniel T. H. Lai<sup>1</sup>, K. Shanti Swarup<sup>2</sup>, Roopak Sinha<sup>1</sup>**
 
 <sup>1</sup> School of Information Technology, Deakin University, Australia  
 <sup>2</sup> Indian Institute of Technology Madras, India
 
 > **Status:** submitted to *IEEE Robotics and Automation Letters* (under review).
 > This page holds additional results, screen recordings and video demonstrations.
-> The dataset and code will be released here after the paper is accepted.
+> The dataset and code will be released here after the paper is accepted. -->
 
 [Paper (coming soon)](#) · [Videos](#videos) · [Additional results](#additional-results) · [Dataset and code](#dataset-and-code) · [Citation](#citation)
 
