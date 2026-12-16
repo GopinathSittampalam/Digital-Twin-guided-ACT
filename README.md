@@ -94,7 +94,7 @@ See the paper for the statistical tests (Wilson intervals, Fisher's exact test, 
 
 | Component | Used in this work |
 |---|---|
-| Robot arm | Kinova Gen3 Lite with two-finger gripper (Kortex API) |
+| Robot arm | Kinova Gen3 Lite with two-finger gripper [Kortex API](https://github.com/Kinovarobotics/Kinova-kortex2_Gen3_G3L) |
 | Cameras | Wrist camera; two Intel RealSense D435 depth cameras beside the table |
 | Digital twin | URDF model, browser view with [Viser](https://github.com/nerfstudio-project/viser), inverse kinematics with [Pink](https://github.com/stephane-caron/pink) |
 | Learning | ACT from [LeRobot](https://github.com/huggingface/lerobot) |
