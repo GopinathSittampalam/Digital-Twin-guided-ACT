@@ -147,7 +147,7 @@ Watch or star this repository to be notified when they are released.
 
 If you find this work useful, please cite:
 
-```bibtex
+<!-- ```bibtex
 @article{sittampalam2026dtact,
   title   = {Data-Efficient Imitation Learning of Pick-and-Place: Digital Twin-Guided {ACT}},
   author  = {Sittampalam, Gopinath and Lai, Daniel T. H. and Swarup, K. Shanti and Sinha, Roopak},
@@ -155,7 +155,7 @@ If you find this work useful, please cite:
   year    = {2026},
   note    = {Under review}
 }
-```
+``` -->
 
 ---
 
