@@ -90,8 +90,6 @@ The DT logs every step of every trial: the gripper position, the joint angles an
 - **The joint-angle subtask policies** mostly **lost the target**: the arm swung away from the object, often because of a wrong prediction for the base joint.
 - **The full-task joint-angle policy** most often closed the gripper far from the cylinder, or never reached it.
 - **The full-task relative Cartesian policy** often drifted away, and it was the only approach that asked the arm to reach targets outside its reach.
- 
-See the paper for the statistical tests (Wilson intervals, Fisher's exact test, logistic regression) and the full failure analysis.
 ---
 
 ## Videos
