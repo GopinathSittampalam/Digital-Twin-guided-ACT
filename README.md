@@ -11,10 +11,25 @@
 
 [Paper (coming soon)](#) · [Videos](#videos) · [Additional results](#additional-results) · [Dataset and code](#dataset-and-code) · [Citation](#citation)
 
-<!-- Replace with the teaser video or GIF -->
-<p align="center">
-  <img src="assets/teaser.gif" width="80%" alt="The DT moves the arm above the cylinder, the pick policy grasps it, the DT carries it to the box, and the place policy releases it.">
-</p>
+<table>
+  <tr>
+    <th align="center">Digital twin (screen recording)</th>
+    <th align="center">Real Kinova Gen3 Lite arm</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href=assets/videos/pick_place_adj_100demo_DT.mp4">
+        <img src="assets/videos/dt_pick_place.gif" width="100%" alt="Digital twin view: the DT moves the arm above the cylinder, the pick policy grasps it, the DT carries it to the box, and the place policy releases it.">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/videos/Pick_place_adj_100demo.mp4">
+        <img src="assets/videos/real_pick_place.gif" width="100%" alt="The real arm performing the same pick-and-place: approach, pick, transfer and place.">
+      </a>
+    </td>
+  </tr>
+</table>
+<p align="center"><sub>Approach (DT) → pick (ACT) → transfer (DT) → place (ACT). Click a video to open the full-quality MP4.</sub></p>
 
 ---
 
