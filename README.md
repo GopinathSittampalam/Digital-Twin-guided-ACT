@@ -18,7 +18,7 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href=assets/videos/pick_place_adj_100demo_DT.mp4">
+      <a href="assets/videos/pick_place_adj_100demo_DT.mp4">
         <img src="assets/videos/dt_pick_place.gif" width="100%" alt="Digital twin view: the DT moves the arm above the cylinder, the pick policy grasps it, the DT carries it to the box, and the place policy releases it.">
       </a>
     </td>
