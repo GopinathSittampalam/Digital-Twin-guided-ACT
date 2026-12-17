@@ -172,11 +172,11 @@ Only the transfer itself is measured: from 3 cm after leaving the grasp spot to 
 
 | Video | Description |
 |---|---|
-| [Full trial: our approach](<a href="assets/videos/Pick_place_adj_100demo.mp4"></a>) | DT approach → pick policy → DT transfer → place policy |
+| [Full trial: our approach](https://gopinathsittampalam.github.io/Digital-Twin-guided-ACT/assets/videos/Pick_place_adj_100demo.mp4) | DT approach → pick policy → DT transfer → place policy |
 | [Demonstration recording](#) | Teleoperation through the DT, with the random hover offset before each learned stage |
 | [Comparison of the four approaches](#) | The same cylinder position for each approach |
 | [Typical failures](#) | Missed grasp (ours), drifting (full-task relative Cartesian), sudden base-joint swing (joint-angle subtasks) |
-| [DT screen recording](#) | Live DT view in the browser: tracked objects, planned path and hand-over |
+| [DT screen recording](https://gopinathsittampalam.github.io/Digital-Twin-guided-ACT/assets/videos/pick_place_adj_100demo_DT.mp4) | Live DT view in the browser: tracked objects, planned path and hand-over |
 
 ---
 
